@@ -1,0 +1,42 @@
+{
+  "inv1.txt": {
+    "invoice_number": "AC-1001",
+    "vendor": "Andes Cloud Ltda",
+    "issue_date": "2026-11-03",
+    "subtotal": 1000,
+    "tax": 190,
+    "total": 1190
+  },
+  "inv2.txt": {
+    "invoice_number": "PD-77",
+    "vendor": "Pacific Data Co",
+    "issue_date": "2026-11-10",
+    "subtotal": 250.5,
+    "tax": 0,
+    "total": 250.5
+  },
+  "inv3.txt": {
+    "invoice_number": "NW/2026/44",
+    "vendor": "Northwind Labs",
+    "issue_date": "2026-12-05",
+    "subtotal": 3200,
+    "tax": 256,
+    "total": 3456
+  },
+  "inv4.txt": {
+    "invoice_number": "BF-902",
+    "vendor": "Blue Fjord Hosting",
+    "issue_date": "2026-10-31",
+    "subtotal": 480,
+    "tax": 120,
+    "total": 600
+  },
+  "inv5.txt": {
+    "invoice_number": "5531",
+    "vendor": "Servicios Maipo SpA",
+    "issue_date": "2026-11-15",
+    "subtotal": 200000,
+    "tax": 38000,
+    "total": 238000
+  }
+}

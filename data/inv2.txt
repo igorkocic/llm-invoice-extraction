@@ -1,0 +1,6 @@
+Vendor: Pacific Data Co
+Invoice No: PD-77
+Date: 2026-11-10
+Subtotal: $250.50
+Tax: $0.00
+Total: $250.50

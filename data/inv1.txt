@@ -1,0 +1,6 @@
+Vendor: Andes Cloud Ltda
+Invoice No: AC-1001
+Date: 2026-11-03
+Subtotal: $1,000.00
+Tax: $190.00
+Total: $1,190.00

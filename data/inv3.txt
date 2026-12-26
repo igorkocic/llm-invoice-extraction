@@ -1,0 +1,6 @@
+NORTHWIND LABS (fictional)
+Bill #NW/2026/44 issued 5 December 2026
+
+Consulting ........ USD 3,200.00
+Sales tax ......... USD 256.00
+Amount due ........ USD 3,456.00

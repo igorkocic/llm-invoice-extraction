@@ -1,0 +1,6 @@
+FACTURA N° 5531 (ficticia)
+Proveedor: Servicios Maipo SpA
+Fecha: 15/11/2026
+Neto: 200.000
+IVA: 38.000
+Total: 238.000 CLP
