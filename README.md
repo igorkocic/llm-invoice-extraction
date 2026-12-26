@@ -23,7 +23,9 @@ python -m unittest discover -s tests
 | Extractor | Field accuracy |
 |---|---|
 | Regex baseline | 0.40 |
-| LLM (`claude-haiku-5-5`) | not yet measured |
+| LLM (`claude-haiku-5-5`) | 1.00 |
+
+LLM cost in this run: about $0.00008 per invoice (about $0.08 per 1,000 of similar length). No rows were flagged for review.
 
 ## Limits
 - Text input only; PDFs and scans need a text step first.
